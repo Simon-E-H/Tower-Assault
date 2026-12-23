@@ -1,9 +1,0 @@
-﻿# Tower-Assault
-
-This is a simple tower defence game built in Unity for a University project at UEA.
-
-# How to run
-
-Open the files in Unity
-
-Press Run
